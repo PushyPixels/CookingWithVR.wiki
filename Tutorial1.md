@@ -50,7 +50,7 @@ It's a little awkward floating in space.  Let's give ourselves a floor.  Click t
 
 Now make sure the **Main Camera** is at 0,0,0 for rotation and position as well.
 
-Why put our camera on the floor?  Unity uses the camera's starting position as the floor reference by default, so when you launch the game in your VR headset, you should see our new floor at your feet, as you'd expect.  Go ahead and hit the Play ▶️ button to confirm this, and hit Stop ⏹️ when you are done.
+*Why put our camera on the floor?*  Unity uses the camera's starting position as the floor reference by default, so when you launch the game in your VR headset, you should see our new floor at your feet, as you'd expect.  Go ahead and hit the Play ▶️ button to confirm this, and hit Stop ⏹️ when you are done.
 
 ## Install the new Input System
 
