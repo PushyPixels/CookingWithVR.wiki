@@ -9,7 +9,7 @@ Writing these text tutorials is *exhausting* for me so don't expect them for eve
 ## Unity3d
 First off, you are going to need to install Unity3d version [2019.3.15f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63841&os=Win) if you haven't already.  The tutorial should work just fine with *many* earlier versions, but if you are starting fresh, may as well start compatible!  When you install, I recommend adding the Windows Build Support (IL2CPP) module; otherwise you may get errors when you try to build on Windows, assuming you don't change the scripting backend in the settings, which will not be covered in this tutorial.
 
-Note: if you are currently in the middle of an important Unity project of your own, *do not replace your installation of Unity3d!*  I highly recommend installing [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) and using that to install [2019.3.15f1] (UnityHub installation link: unityhub://2019.3.15f1/59ff3e03856d) as an independent installation.  This will protect you from the update breaking compatibility within your game project.  Upgrading a project is always a risk and a potential time-sink.
+Note: if you are currently in the middle of an important Unity project of your own, *do not replace your installation of Unity3d!*  I highly recommend installing [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) and using that to install [2019.3.15f1] (UnityHub installation link: **unityhub://2019.3.15f1/59ff3e03856d**) as an independent installation.  This will protect you from the update breaking compatibility within your game project.  Upgrading a project is always a risk and a potential time-sink.
 
 ## git
 
