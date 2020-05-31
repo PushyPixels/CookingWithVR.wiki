@@ -14,7 +14,7 @@ Note: if you are currently in the middle of an important Unity project of your o
 
 ## git
 
-While Unity is downloading, assuming you don't already have it, get [git](https://git-scm.com/download/win)!  If you no nothing about git, don't be overwhelmed by all the settings that it asks about.  Just go with the defaults.  We're on a website called "GitHub" may as well have the tools for it! <3
+While Unity is downloading, assuming you don't already have it, get [git](https://git-scm.com/download/win)!  If you know nothing about git, don't be overwhelmed by all the settings that it asks about.  Just go with the defaults.  We're on a website called "GitHub" may as well have the tools for it! <3
 
 # Getting started
 
