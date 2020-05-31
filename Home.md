@@ -1,3 +1,3 @@
 Welcome to the CookingWithVR wiki!
 
-[Tutorial1]
+[Turtorial1](Tutorial1)
