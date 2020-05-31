@@ -23,4 +23,16 @@ Clone from [this branch](LINKMISSING)
 
 ## Starting a new project
 
-Open unity
+Open Unity, or Unity Hub and create a new project.
+
+The project we are making is intended to be as universal and future-proof as permissible, so we'll be selecting the **Universal Render Pipeline** starting package.  This will give us access to many advanced rendering features and allow us to use ShaderLab, which is a really fun way to explore shaders without having to learn to write them yourself.
+
+Once the project is opened, you should see a scene with some carpentry tools in the editor.  It's a great reference scene to see how to set up post processing effects, but we're not going to use it for right now.  Go ahead and create a new scene by clicking the **File** menu and selecting **New Scene...** from the pulldown.  Give your new scene a name, and save it into the **Scenes** folder.  If the scene doesn't automatically open, double-click the scene in the **Project** window to open it.  The carpentry tools should disappear and you should be presented with a mostly-empty scene.
+
+# Tutorial 1: Basic VR Input
+
+## Getting our Head in the game
+
+Right now, you can hit the Play ▶️ button at the top of the screen to run our "game."  You'll see nothing but a stationary horizon though.  Hit the Stop ⏹️ button after you are done checking things out.
+
+So our first order of business is to get our head in the game.  First, we're going to enable VR.  Open the **Project Settings** window and click on the **Player** tab on the left column.  Expand the **XR Settings** 
