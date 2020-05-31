@@ -73,6 +73,8 @@ Go ahead and hit Play ▶️ and make sure it works like it did last time you ch
 
 We'll be using spheres to represent our meathooks.  Go ahead and make a sphere in your scene by pressing the plus **+** button on the Hierarchy window and choosing **3D Object->Sphere**.  If it's not already selected, select it in your scene by clicking **Sphere** in the **Hierarchy** window.  It doesn't really matter where we put this sphere, but we should make it smaller as our hands are *way* smaller than 1 meter!  In the **Inspector** under the **Transform** component change the **Scale** values to **0.05, 0.05, 0.05** to make the sphere 5 cm in size.
 
+Like we did for our head, scroll down in the **Inspector** window till you see the **Add Component** button.  Click it and type in "**Tracked Pose Driver**" and click **Tracked Pose Driver (New Input System)** in the list.  This will add the component in the **Inspector**.
+
 Now, we follow the same steps that we did above for our head, with slightly different settings so that Unity understands that this is our left hand, not our head.  Leave the **Tracking Type** and **Update Type** to what they are set to and click the plus **+** button across from **Position Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->XR Controller->XR Controller (Left Hand)->◉devicePosition**.  The binding should now read **devicePosition \[LeftHand XR Controller\]**.
 
 Do the same for rotation: click the plus **+** button across from **Rotation Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->XR Controller->XR Controller (Left Hand)->◉deviceRotation**.  The binding should now read **deviceRosition \[LeftHand XR Controller\]**.
@@ -80,3 +82,5 @@ Do the same for rotation: click the plus **+** button across from **Rotation Act
 Now, we can make our right hand.  Simply duplicate the sphere in the scene (Select it in the **Hierarchy**, right-click, **Duplicate**) and then change the devicePosition and deviceRotation bindings to use the **XR Controller (Right Hand)** bindings instead.
 
 Let's test it!  Hit the Play ▶️ button!  If you hold your controllers, you should see two spheres following them!  Congratulations!  Hit Stop ⏹️ when you are done.
+
+Finally, rename your spheres to "LeftHand" and "RightHand" so that you know these are your hands.  You can do this by clicking each sphere in the **Hierarchy** and then clicking the name again to rename.  Optionally you can drag them onto your Main Camera so they are child objects for Scene organization purposes.
