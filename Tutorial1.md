@@ -1,4 +1,4 @@
-Heya!  This is the text tutorial for the new show!
+Heya!  This is the text tutorial for the new show!  It is currently *under construction* so please pardon the debris!
 
 We're going to be doing VR development here, so you'll need a headset.  The instructions I've written are *supposed* to work for all commercial 6dof headsets.  That said *I do not have access to most headsets!*  So this is *only* tested using a Quest with Virtual Desktop at the moment.  If you find problems, *please* [create an issue](https://github.com/PushyPixels/CookingWithVR/issues/new) and [contact me](mailto:pushypixels@pushypixels.com) so that I can work with you to get things figured out.
 
@@ -13,4 +13,14 @@ Note: if you are currently in the middle of an important Unity project of your o
 
 While Unity is downloading, assuming you don't already have it, get [git](https://git-scm.com/download/win)!  If you no nothing about git, don't be overwhelmed by all the settings that it asks about.  Just go with the defaults.  We're on a website called "GitHub" may as well have the tools for it! <3
 
-# 
+# Getting started
+
+## Cloning the starter assets
+
+Clone from [this branch](LINKMISSING)
+
+**NOTE TO MAX:**  (May not need this step for first one) Let's set up a branch for each project, and sub-branches for the starting point of each tutorial step.  The sub-branches should be made as early as possible so that single-branch pulls pull less history.
+
+## Starting a new project
+
+Open unity
