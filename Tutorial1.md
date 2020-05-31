@@ -84,3 +84,5 @@ Now, we can make our right hand.  Simply duplicate the sphere in the scene (Sele
 Let's test it!  Hit the Play ▶️ button!  If you hold your controllers, you should see two spheres following them!  Congratulations!  Hit Stop ⏹️ when you are done.
 
 Finally, rename your spheres to "LeftHand" and "RightHand" so that you know these are your hands.  You can do this by clicking each sphere in the **Hierarchy** and then clicking the name again to rename.  Optionally you can drag them onto your Main Camera so they are child objects for Scene organization purposes.
+
+Save your scene, save your project, and don't forget to check in your changes into git!
