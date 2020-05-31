@@ -29,12 +29,27 @@ Open Unity, or Unity Hub and create a new project.
 
 The project we are making is intended to be as universal and future-proof as permissible, so we'll be selecting the **Universal Render Pipeline** starting package.  This will give us access to many advanced rendering features and allow us to use ShaderLab, which is a really fun way to explore shaders without having to learn to write them yourself.
 
-Once the project is opened, you should see a scene with some carpentry tools in the editor.  It's a great reference scene to see how to set up post processing effects, but we're not going to use it for right now.  Go ahead and create a new scene by clicking the **File** menu and selecting **New Scene...** from the pulldown.  Give your new scene a name, and save it into the **Scenes** folder.  If the scene doesn't automatically open, double-click the scene in the **Project** window to open it.  The carpentry tools should disappear and you should be presented with a mostly-empty scene.
+Once the project is opened, you should see a scene with some carpentry tools in the editor.  It's a great reference scene to see how to set up post processing effects, but we're not going to use it for right now.  Go ahead and create a new scene by clicking the **File** menu and selecting **New Scene** from the pulldown.  Now go into **File** again and choose **Save**.  Give your new scene a name, and save it into the **Scenes** folder.  If the scene doesn't automatically open, double-click the scene in the **Project** window to open it.  The carpentry tools should disappear and you should be presented with a mostly-empty scene.
 
 # Tutorial 1: Basic VR Input
 
 ## Getting our Head in the game
 
-Right now, you can hit the Play ▶️ button at the top of the screen to run our "game."  You'll see nothing but a stationary horizon though.  Hit the Stop ⏹️ button after you are done checking things out.
+Right now, you can hit the Play ▶️ button at the top of the screen to run our "game."  You'll see nothing but a stationary horizon on your computer screen though, and likely nothing on your VR headset.  Hit the Stop ⏹️ button after you are done checking things out.
 
-So our first order of business is to get our head in the game.  First, we're going to enable VR.  Open the **Project Settings** window and click on the **Player** tab on the left column.  Expand the **XR Settings** 
+So our first order of business is to get our head in the game.  First, we're going to enable VR.  Open the **Project Settings** window and click on the **Player** tab on the left column.  Expand the **XR Settings** header and under the scary-sounding **Deprecated Settings** heading click the checkmark next to **Virtual Reality Supported.**  It should automatically add the appropriate SDKs for your device.
+
+*Why are we using a deprecated option?* Even now, VR is still very much in flux, though it's stabilized a lot since I last tried writing a tutorial up.  The legacy XR support is currently more compatible with a wider range of headsets.  Almost everything we learn in these tutorials will work in the new XR Plugin system as well, so if you'd feel more comfortable setting that up, please do so!  But it is beyond the scope of this tutorial.
+
+Hit the Play ▶️ button again, and put on your VR headset!  You should see a horizon, and you should be able to look around as you'd expect in a VR game!  Wow, that was *easy* wasn't it?  Hit the Stop ⏹️ button when you are done.
+
+## Standing room
+
+It's a little awkward floating in space.  Let's give ourselves a floor.  Click the plus **+** button at the top of the **Hierarchy** window, choose **3D Object->Plane**.  It should appear at 0,0,0 in your scene.  If it does not, click on the **Plane** in the **Hierarchy** and set the **Position** and **Rotation** fields of the **Transform** component to 0's.  (You can do this automatically using the **Reset** option in the triple dot **⋮** menu to the right of the **Transform** heading.)
+
+Now make sure the **Main Camera** is at 0,0,0 for rotation and position as well.
+
+Why put our camera on the floor?  Unity uses the camera's starting position as the floor reference by default, so when you launch the game in your VR headset, you should see our new floor at your feet, as you'd expect.  Go ahead and hit the Play ▶️ button to confirm this.
+
+## Give yourself a Hand (or two!)
+
