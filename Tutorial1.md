@@ -45,16 +45,26 @@ Hit the Play ▶️ button again, and put on your VR headset!  You should see a 
 
 ## Standing room
 
-It's a little awkward floating in space.  Let's give ourselves a floor.  Click the plus **+** button at the top of the **Hierarchy** window, choose **3D Object->Plane**.  It should appear at 0,0,0 in your scene.  If it does not, click on the **Plane** in the **Hierarchy** and set the **Position** and **Rotation** fields of the **Transform** component to 0's.  (You can do this automatically using the **Reset** option in the triple dot **⋮** menu to the right of the **Transform** heading.)
+It's a little awkward floating in space.  Let's give ourselves a floor.  Click the plus **+** button at the top of the **Hierarchy** window, choose **3D Object->Plane**.  It should appear at 0,0,0 in your scene.  If it does not, click on the **Plane** in the **Hierarchy** and in the **Inspector** window set the **Position** and **Rotation** fields of the **Transform** component to 0's.  (You can do this automatically using the **Reset** option in the triple dot **⋮** menu to the right of the **Transform** heading.)
 
 Now make sure the **Main Camera** is at 0,0,0 for rotation and position as well.
 
-Why put our camera on the floor?  Unity uses the camera's starting position as the floor reference by default, so when you launch the game in your VR headset, you should see our new floor at your feet, as you'd expect.  Go ahead and hit the Play ▶️ button to confirm this.
+Why put our camera on the floor?  Unity uses the camera's starting position as the floor reference by default, so when you launch the game in your VR headset, you should see our new floor at your feet, as you'd expect.  Go ahead and hit the Play ▶️ button to confirm this, and hit Stop ⏹️ when you are done.
+
+## Install the new Input System
+
+Unity finally has a new input system and it desperately needed one, as the old one is *very* limited and had a lot of problems.  It's not built-in though so we'll have to install it first.
+
+Open up the **Package Manager** window and wait for a moment while the list fully populates.  After it does, click **Input System** in the left tab list, and click **Install** in the lower right of the window.  It will give you a big warning, go ahead and hit **Yes** as this warning is mostly for people who already have a functioning project; ours is brand-new so we haven't used any legacy input.  The Unity project will restart (hit **Save** on your scene when it asks!) and you'll be back where we were before, but with the new Input System installed.
 
 ## Give yourself a Hand (or two!)
 
 Okay, so, first, we're gonna do something that doesn't seem necessary, but may as well clean things up right now.  Unity by default tries to make VR stuff work as easily as possible, which means they automatically assume that you want your Main Camera to move with your head.  But we really should *explicitly* tell Unity we want to track our headset position using the Main Camera.  To do this, we'll add a **Tracked Pose Driver** component to our Main Camera.
 
-But by default, in the old XR system (which we are using) the **Tracked Pose Driver** component is not included by default.  So open up the **Package Manager** window and wait for a moment while the list fully populates.  After it does, scroll all the way down to the bottom and select **XR Legacy Input Helpers**
+Click the **Main Camera** in the **Hierarchy** window and scroll down in the **Inspector** window till you see the **Add Component** button.  Click it and type in "**Tracked Pose Driver**" and click **Tracked Pose Driver (New Input System)** in the list.  This will add the component in the **Inspector**.
 
-Gah actually might be included in new input, check first
+The **Tracked Pose Driver** must be configured to work properly.  Leave the **Tracking Type** and **Update Type** to what they are set to and click the plus **+** button across from **Position Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->Tracked Device->◉devicePosition**.  The binding should now read **devicePosition \[Tracked Device\]**.
+
+Do the same for rotation: click the plus **+** button across from **Rotation Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->Tracked Device->◉deviceRotation**.  The binding should now read **deviceRotation \[Tracked Device\]**.
+
+Go ahead and hit Play ▶️ and make sure it works like it did last time you checked.  Hit Stop ⏹️ when you are done.
