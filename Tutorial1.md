@@ -72,7 +72,7 @@ Like we did for our head, scroll down in the **Inspector** window till you see t
 
 Now, we follow the same steps that we did above for our head, with slightly different settings so that Unity understands that this is our left hand, not our head.  Leave the **Tracking Type** and **Update Type** to what they are set to and click the plus **+** button across from **Position Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->XR Controller->XR Controller (Left Hand)->◉devicePosition**.  The binding should now read **devicePosition \[LeftHand XR Controller\]**.
 
-Do the same for rotation: click the plus **+** button across from **Rotation Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->XR Controller->XR Controller (Left Hand)->◉deviceRotation**.  The binding should now read **deviceRosition \[LeftHand XR Controller\]**.
+Do the same for rotation: click the plus **+** button across from **Rotation Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->XR Controller->XR Controller (Left Hand)->◉deviceRotation**.  The binding should now read **deviceRotation \[LeftHand XR Controller\]**.
 
 Now, we can make our right hand.  Simply duplicate the sphere in the scene (Select it in the **Hierarchy**, right-click, **Duplicate**) and then change the devicePosition and deviceRotation bindings to use the **XR Controller (Right Hand)** bindings instead.
 
