@@ -57,9 +57,9 @@ Unity finally has a new input system and it desperately needed one, as the old o
 
 Open up the **Package Manager** window and wait for a moment while the list fully populates.  After it does, click **Input System** in the left tab list, and click **Install** in the lower right of the window.  It will give you a big warning, go ahead and hit **Yes** as this warning is mostly for people who already have a functioning project; ours is brand-new so we haven't used any legacy input.  The Unity project will restart (hit **Save** on your scene when it asks!) and you'll be back where we were before, but with the new Input System installed.
 
-## Give yourself a Hand (or two!)
+## More Head Games
 
-Okay, so, first, we're gonna do something that doesn't seem necessary, but may as well clean things up right now.  Unity by default tries to make VR stuff work as easily as possible, which means they automatically assume that you want your Main Camera to move with your head.  But we really should *explicitly* tell Unity we want to track our headset position using the Main Camera.  To do this, we'll add a **Tracked Pose Driver** component to our Main Camera.
+Okay, so, first, we're gonna do something that doesn't seem necessary, but may as well clean things up right now, and it will be good practice for the next step.  Unity by default tries to make VR stuff work as easily as possible, which means they automatically assume that you want your Main Camera to move with your head.  But we really should *explicitly* tell Unity we want to track our headset position using the Main Camera.  To do this, we'll add a **Tracked Pose Driver** component to our Main Camera.
 
 Click the **Main Camera** in the **Hierarchy** window and scroll down in the **Inspector** window till you see the **Add Component** button.  Click it and type in "**Tracked Pose Driver**" and click **Tracked Pose Driver (New Input System)** in the list.  This will add the component in the **Inspector**.
 
@@ -68,3 +68,7 @@ The **Tracked Pose Driver** must be configured to work properly.  Leave the **Tr
 Do the same for rotation: click the plus **+** button across from **Rotation Action** and choose **Add Binding**.  A new binding labeled **<No Binding>** will appear.  Double-click this binding and click **Path->Tracked Device->◉deviceRotation**.  The binding should now read **deviceRotation \[Tracked Device\]**.
 
 Go ahead and hit Play ▶️ and make sure it works like it did last time you checked.  Hit Stop ⏹️ when you are done.
+
+## Give yourself a Hand (or two!)
+
+Time to make some hands!  Today, we'll be using Spheres to represent our meathooks.
