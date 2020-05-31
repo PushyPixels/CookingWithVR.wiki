@@ -2,6 +2,8 @@ Heya!  This is the text tutorial for the new show!  It is currently *under const
 
 We're going to be doing VR development here, so you'll need a headset.  The instructions I've written are *supposed* to work for all commercial 6dof headsets.  That said *I do not have access to most headsets!*  So this is *only* tested using a Quest with Virtual Desktop at the moment.  If you find problems, *please* [create an issue](https://github.com/PushyPixels/CookingWithVR/issues/new) and [contact me](mailto:pushypixels@pushypixels.com) so that I can work with you to get things figured out.
 
+Writing these text tutorials is *exhausting* for me so don't expect them for every episode!  I'll try and open this wiki up for user edits ASAP so that more tutorials can be added in case I can't get to them.
+
 # Tool Setup
 
 ## Unity3d
