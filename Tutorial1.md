@@ -18,12 +18,6 @@ While Unity is downloading, assuming you don't already have it, get [git](https:
 
 # Getting started
 
-## Cloning the starter assets
-
-Clone from [this branch](LINKMISSING)
-
-**NOTE TO MAX:**  (May not need this step for first one) Let's set up a branch for each project, and sub-branches for the starting point of each tutorial step.  The sub-branches should be made as early as possible so that single-branch pulls pull less history.
-
 ## Starting a new project
 
 Open Unity or Unity Hub and create a new project.
@@ -86,4 +80,4 @@ Let's test it!  Hit the Play ▶️ button!  If you hold your controllers, you s
 
 Finally, rename your spheres to "LeftHand" and "RightHand" so that you know these are your hands.  You can do this by clicking each sphere in the **Hierarchy** and then clicking the name again to rename.  Optionally you can drag them onto your Main Camera so they are child objects for Scene organization purposes.
 
-Save your scene, save your project, and don't forget to check in your changes into git!
+Save your scene, save your project, and we're done with Tutorial1!
