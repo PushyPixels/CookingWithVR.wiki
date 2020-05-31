@@ -53,3 +53,8 @@ Why put our camera on the floor?  Unity uses the camera's starting position as t
 
 ## Give yourself a Hand (or two!)
 
+Okay, so, first, we're gonna do something that doesn't seem necessary, but may as well clean things up right now.  Unity by default tries to make VR stuff work as easily as possible, which means they automatically assume that you want your Main Camera to move with your head.  But we really should *explicitly* tell Unity we want to track our headset position using the Main Camera.  To do this, we'll add a **Tracked Pose Driver** component to our Main Camera.
+
+But by default, in the old XR system (which we are using) the **Tracked Pose Driver** component is not included by default.  So open up the **Package Manager** window and wait for a moment while the list fully populates.  After it does, scroll all the way down to the bottom and select **XR Legacy Input Helpers**
+
+Gah actually might be included in new input, check first
