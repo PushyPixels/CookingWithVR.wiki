@@ -1,6 +1,6 @@
 Heya!  This is the text tutorial for the new show!
 
-We're going to be doing VR development here, so you'll need a headset.  The instructions I've written are *supposed* to work for all commercial 6dof headsets.  That said *I do not have access to most headsets!*  So this is *only* tested using a Quest with Virtual Desktop at the moment.  If you find problems, *please* [create an issue](https://github.com/PushyPixels/CookingWithVR/issues/new) and [contact me](pushypixels@pushypixels.com) so that I can work with you to get things figured out.
+We're going to be doing VR development here, so you'll need a headset.  The instructions I've written are *supposed* to work for all commercial 6dof headsets.  That said *I do not have access to most headsets!*  So this is *only* tested using a Quest with Virtual Desktop at the moment.  If you find problems, *please* [create an issue](https://github.com/PushyPixels/CookingWithVR/issues/new) and [mailto:contact me](pushypixels@pushypixels.com) so that I can work with you to get things figured out.
 
 # Tool Setup
 
